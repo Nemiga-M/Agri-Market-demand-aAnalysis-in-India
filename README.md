@@ -1,5 +1,6 @@
 # Agri-Market-demand-Analysis-in-India
 Data-driven analysis of agricultural markets across India using Power BI. This project explores commodity demand, price trends (MSP, modal), market performance, and arrival patterns to identify profitable mandis and optimize farmer decision-making.
+
 This project enables farmers and stakeholders to make smarter, data-backed decisions by identifying profitable markets, understanding demand trends, and minimizing risks associated with price fluctuations.
 # 🌾 Agricultural Supply & Demand Analysis (India)
 > "If agriculture goes wrong, nothing else will have a chance to go right."
