@@ -1,9 +1,10 @@
-# Agri-Market-demand-Analysis-in-India
+# 🌾 Agricultural Supply & Price Trend Analysis
+> "If agriculture goes wrong, nothing else will have a chance to go right."
+
 Data-driven analysis of agricultural markets across India using Power BI. This project explores commodity demand, price trends (MSP, modal), market performance, and arrival patterns to identify profitable mandis and optimize farmer decision-making.
 
 This project enables farmers and stakeholders to make smarter, data-backed decisions by identifying profitable markets, understanding demand trends, and minimizing risks associated with price fluctuations.
-# 🌾 Agricultural Supply & Demand Analysis (India)
-> "If agriculture goes wrong, nothing else will have a chance to go right."
+
 ## 🎯 Problem Statement
 
 Agricultural markets in India are highly **fragmented and volatile**, making it difficult for farmers to:
@@ -125,10 +126,16 @@ Agricultural markets in India are highly **fragmented and volatile**, making it 
 
 ---
 ## 📊 Dashboard
-<img width="1078" height="695" alt="Region Analysis" src="https://github.com/user-attachments/assets/aa591437-1c9c-4278-82a4-0092a559a65a" />
-<img width="1077" height="700" alt="Market Analysis" src="https://github.com/user-attachments/assets/f3a76bba-bdb8-4df7-a5e0-eef413a0ca9a" />
-<img width="1070" height="696" alt="Farmers Insight" src="https://github.com/user-attachments/assets/e8e998f4-d533-4665-9d15-b748f0789faf" />
-<img width="1072" height="683" alt="key insights" src="https://github.com/user-attachments/assets/d2d0c2e3-0858-437b-ba96-3d7401af704a" />
+<img width="1324" height="847" alt="Region Analysis" src="https://github.com/user-attachments/assets/aafe0dc5-6dd0-44d1-9282-a2ed0625dcb8" />
+
+<img width="1320" height="840" alt="Market Analysis" src="https://github.com/user-attachments/assets/89a63903-e405-43fc-952b-8af5ce54acb1" />
+
+<img width="1328" height="848" alt="Farmers Insights" src="https://github.com/user-attachments/assets/055a82f6-7699-4601-84e5-8a4914bbfaa9" />
+
+<img width="1328" height="834" alt="info" src="https://github.com/user-attachments/assets/40080c4d-98fb-4d34-a362-52ae81131628" />
+
+
+
 
 ---
 
